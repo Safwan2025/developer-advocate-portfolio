@@ -1,5 +1,10 @@
 # Safwan Kher Allah — Developer Advocate Portfolio
 
+## Portfolio navigation
+
+[Interactive CV](https://safwan2025.github.io/full-stack-product-engineering-portfolio/ai/cv/) · [Applied AI & Arabic Speech Studio](https://safwan2025.github.io/full-stack-product-engineering-portfolio/ai/) · [Full-stack Engineering](https://safwan2025.github.io/full-stack-product-engineering-portfolio/) · [Developer Advocate Portfolio](https://safwan2025.github.io/developer-advocate-portfolio/)
+
+
 [![Portfolio](https://img.shields.io/badge/Portfolio-GitHub%20Pages-0969da?logo=github)](https://safwan2025.github.io/developer-advocate-portfolio/)
 [![CI](https://github.com/Safwan2025/developer-advocate-portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/Safwan2025/developer-advocate-portfolio/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/Code-MIT-2ea44f.svg)](./LICENSE)

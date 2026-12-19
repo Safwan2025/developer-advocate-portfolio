@@ -13,7 +13,7 @@
 
 I build useful software, explain complex systems clearly, and turn developer feedback into better products and learning experiences. My work spans software engineering, AWS and Databricks, data engineering, developer enablement, and hands-on technical education.
 
-**[View the portfolio site](https://safwan2025.github.io/developer-advocate-portfolio/)** · **[Connect on LinkedIn](https://www.linkedin.com/in/safwan-kherallah-24031987)**
+**[View the portfolio site](https://safwan2025.github.io/developer-advocate-portfolio/)** · **[Connect on LinkedIn](https://www.linkedin.com/in/safwan-kherallah)**
 
 ## Featured projects
 
@@ -129,6 +129,6 @@ python -m http.server 8080
 ## Contact
 
 **Safwan Kher Allah** · Dortmund, Germany  
-[GitHub](https://github.com/Safwan2025) · [LinkedIn](https://www.linkedin.com/in/safwan-kherallah-24031987)
+[GitHub](https://github.com/Safwan2025) · [LinkedIn](https://www.linkedin.com/in/safwan-kherallah)
 
 Code samples are available under the [MIT License](./LICENSE). The written templates in the Developer Advocate Field Guide use [CC BY 4.0](./projects/developer-advocate-field-guide/LICENSE).

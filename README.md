@@ -4,6 +4,12 @@
 
 [Interactive CV](https://safwan2025.github.io/full-stack-product-engineering-portfolio/ai/cv/) · [Applied AI & Arabic Speech Studio](https://safwan2025.github.io/full-stack-product-engineering-portfolio/ai/) · [Full-stack Engineering](https://safwan2025.github.io/full-stack-product-engineering-portfolio/) · [Developer Advocate Portfolio](https://safwan2025.github.io/developer-advocate-portfolio/)
 
+## MASAR Tutor · Bilingual developer education
+
+Try the learner demo and ask “What is the OSI model?” Open the citation to jump to the networking lesson. The [Help Center](https://tutor.masar-next.de/help) explains the learner and instructor workflows in both languages.
+
+[Try MASAR Tutor](https://tutor.masar-next.de)
+
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-GitHub%20Pages-0969da?logo=github)](https://safwan2025.github.io/developer-advocate-portfolio/)
 [![CI](https://github.com/Safwan2025/developer-advocate-portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/Safwan2025/developer-advocate-portfolio/actions/workflows/ci.yml)
